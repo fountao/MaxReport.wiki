@@ -13,4 +13,7 @@ Currently, its main missions are to optimize the results of MaxQuant and to prov
 
 Current version: 2.1; Last updated: 2016-02-26 
 
-Please visit [MaxReport Homepage](http://websdoor.net/bioinfo/maxreport/)!
+Please visit [MaxReport Homepage](http://websdoor.net/bioinfo/maxreport/) to download MaxReport package!
+
+*MaxReport package contains MaxReport_CMD (core program), MaxReport_GUI (GUI shell for MaxReport_CMD), pdf documentation and resource files.
+*The current version of MaxReport tool was developed and tested using ActivePython (version 2.7.5.6) under a Windows system. In addition, NumPy (version 1.8.1) was used for mathematical calculation. Pygal (version 1.7.0) was used for creating statistical figures in scalable vector graphics (SVG) format. XlsxWriter (version 0.6.4) was used to generate combined result tables in Excel format (xlsx). wxPython (version 3.0) was applied for GUI development. PyInstaller (version 2.1) was used to distribute the MaxReport script into a standalone executable program under Windows.
