@@ -13,6 +13,10 @@ Currently, its main missions are to optimize the results of MaxQuant and to prov
 
 Current version: 2.1; Last updated: 2016-02-26 
 
+**Citing MaxReport:**
+
+Zhou T, Li C, Zhao W, Wang X, Wang F, Sha J (2016) MaxReport: An Enhanced Proteomic Result Reporting Tool for MaxQuant. PLoS ONE 11(3): e0152067. [doi:10.1371/journal.pone.0152067](http://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0152067)
+
 Please visit [MaxReport Homepage](http://websdoor.net/bioinfo/maxreport/) to download MaxReport package!
 
 *MaxReport package contains MaxReport_CMD (core program), MaxReport_GUI (GUI shell for MaxReport_CMD), pdf documentation and resource files.
